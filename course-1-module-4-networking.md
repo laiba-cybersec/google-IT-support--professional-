@@ -13,3 +13,5 @@ In this Assignment: I've built a solid grasp of core networking concept-includin
 In this Assignment: After completing the Module 4 challenge, I built a strong understanding of core networking concept  including networks, the internet, the web, clients, packets, and routing. I also learned how hubs, switches, fiber optic cables, access points, and Wi-Fi work alongside TCP/IP, DNS, and network protocol and how all of these concepts connect to practical IT support.
 
 <img width="832" height="602" alt="Screenshot (76)" src="https://github.com/user-attachments/assets/9b9d4e12-5a4d-4cf1-8210-e95c1a6673f6" />
+
+[Module 5 Software ](course-1-module-5-software.md)
