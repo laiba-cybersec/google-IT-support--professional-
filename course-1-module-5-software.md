@@ -25,7 +25,7 @@ In this  Assignment : I completed this module challenge after thoroughly underst
 
 <img width="838" height="657" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/096ac24e-9a46-408c-a471-6cf22d9f76e7" />
 
-
+[Module 6 Troubleshooting ](course-1-module-6-troubleshooting.md)
 
 
 
