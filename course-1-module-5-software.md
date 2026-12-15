@@ -11,6 +11,29 @@ In this Assignment : I have deeply observed the introduction to software, coding
 ## Labs : 
 ** Score**:30/30
 In this labs: I understood and completed the hands on practical work on downloading, installing, and removing the 64 bit versions of Mozilla Firefox , VLC media player, and GIMP on windows and Linux.
-<img width="1366" height="768" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/9dc0ef98-261b-4897-a450-d94e052dc4c8" />
-<img width="1366" height="768" alt="Screenshot (79)" src="https://github.com/user-attachments/assets/1fe2eab1-ed81-4d20-b21b-f52dcbce46c0" />
-<img width="1366" height="768" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/fca73392-ec44-417a-9699-63725c9e82da" />
+<img
+ width="1366" height="768" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/9dc0ef98-261b-4897-a450-d
+94e052dc4c8" />
+<i
+ mg width="1366" height="768" alt="Screenshot (79)" src="https://github.com/user-attachments/assets/1fe2eab1-ed81-4d20-b21b-f52dcbce46c0" />
+<
+ img width="1366" height="768" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/fca73392-ec44-417a-9699-63725c9e82da" />
+
+### Grade Assignment :
+**Grade **:97.50/100
+In this  Assignment : I completed this module challenge after thoroughly understanding application software, assembly language, automation, coding, copyright, .exe , firmware, Git, interpreted programming language,  programming, script, software bug, and system software.
+
+<img width="838" height="657" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/096ac24e-9a46-408c-a471-6cf22d9f76e7" />
+
+
+
+
+
+
+
+
+
+
+
+
+
