@@ -6,18 +6,18 @@ In this Assignment : I have deeply observed the introduction to software, coding
 ## Assignment 2:
 **Grade **:100/100
  In  this Assignment:  I deeply studies software automation, software management, and installing, updating, and removing software on windows and Linux.
- <img width="832" height="602" alt="Screenshot (76)" src="https://github.com/user-attachments/assets/fa1bd631-d8b5-4926-a0b1-332d2b36145d" />
+ <img width="855" height="588" alt="Screenshot (84)" src="https://github.com/user-attachments/assets/dcf2ee21-d1b9-49bd-995b-92a292898cd8" />
+
 ### Module 5:
 ## Labs : 
 ** Score**:30/30
-In this labs: I understood and completed the hands on practical work on downloading, installing, and removing the 64 bit versions of Mozilla Firefox , VLC media player, and GIMP on windows and Linux.
-<img
- width="1366" height="768" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/9dc0ef98-261b-4897-a450-d
-94e052dc4c8" />
-<i
- mg width="1366" height="768" alt="Screenshot (79)" src="https://github.com/user-attachments/assets/1fe2eab1-ed81-4d20-b21b-f52dcbce46c0" />
-<
- img width="1366" height="768" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/fca73392-ec44-417a-9699-63725c9e82da" />
+In this labs: I understood and completed the hands on practical work on downloading, installing, and removing the 64 bit versions of Mozilla Firefox , VLC media player, and GIMP on windows and Linux
+<img width="1366" height="768" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/daa0cba8-02de-4d36-89f7-3fb4aa074444" />
+
+<img width="1366" height="768" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/44495637-bee6-42e9-8a72-ebbd73603f80" />
+
+<img width="1366" height="768" alt="Screenshot (79)" src="https://github.com/user-attachments/assets/8d24323d-ce9d-43b3-a8f3-eb387e9a9ba5" />
+
 
 ### Grade Assignment :
 **Grade **:97.50/100
